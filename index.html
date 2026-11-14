@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta name="description" content="Portfólio de Kauê Sobral, desenvolvedor full-stack sênior com atuação full-cycle, da arquitetura ao deploy na AWS.">
+  <link rel="canonical" href="https://defaultd.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Kauê Sobral | Desenvolvedor Full-Stack Sênior">
+  <meta property="og:description" content="Engenharia de software full-cycle, SaaS multi-tenant, cloud e mensageria. Conheça meus projetos e minha trajetória.">
+  <meta property="og:url" content="https://defaultd.github.io/">
+  <meta property="og:image" content="https://defaultd.github.io/assets/kaue-sobral.jpg">
+  <meta property="og:image:alt" content="Kauê Sobral">
+  <meta name="twitter:card" content="summary">
+  <title>Kauê Sobral | Engenharia de Software</title>
+  <script>
+    // Aplica o tema salvo antes de pintar a página e evita uma troca de cor visível.
+    try {
+      if (localStorage.getItem('ks-portfolio-theme') === 'light') {
+        document.documentElement.dataset.theme = 'light';
+      }
+    } catch { /* O tema padrão funciona quando o armazenamento está indisponível. */ }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/icone.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo" data-i18n="ui.skip">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="shell navbar">
+      <a class="brand" href="#inicio">
+        <span class="brand-icon" aria-hidden="true">&gt;_</span>
+        <span>kauê<span class="brand-dot">.</span>sobral</span>
+      </a>
+
+      <nav class="nav-links" id="navigation" aria-label="Navegação principal" data-i18n-label="ui.navigation">
+        <a href="#inicio" aria-current="location" data-i18n="nav.about">Sobre</a>
+        <a href="#stack" data-i18n="nav.stack">Stack</a>
+        <a href="#projetos" data-i18n="nav.projects">Projetos</a>
+        <a href="#experiencia" data-i18n="nav.experience">Experiência</a>
+        <a href="#contato" data-i18n="nav.contact">Contato</a>
+      </nav>
+
+      <div class="nav-tools">
+        <div class="language-switch" role="group" aria-label="Idioma" data-i18n-label="ui.language">
+          <button type="button" data-language="pt" aria-label="Português" aria-pressed="true">PT</button>
+          <button type="button" data-language="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-button theme-toggle" id="theme-toggle" aria-label="Ativar tema claro" title="Ativar tema claro">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.3A9 9 0 0 1 10.7 3.1 9 9 0 1 0 20.9 13.3Z"/></svg>
+        </button>
+        <button type="button" class="icon-button menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-controls="navigation" aria-expanded="false">
+          <span class="menu-lines" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="hero" id="inicio" aria-labelledby="hero-title" tabindex="-1">
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="signal-dot" aria-hidden="true"></span><span data-i18n="hero.kicker">OLÁ, EU SOU KAUÊ SOBRAL</span></p>
+          <h1 id="hero-title"><span data-i18n="hero.titleStart">Do código</span> <span class="accent" data-i18n="hero.titleEnd">à produção.</span></h1>
+          <p class="hero-role" data-i18n="hero.role">Desenvolvedor Full-Stack Sênior</p>
+          <!-- Edite a apresentação e as duas versões dos textos no objeto translations em script.js. -->
+          <p class="hero-bio" data-i18n="hero.bio">Construo plataformas SaaS e levo produtos da arquitetura à AWS. Trabalho com automação de deploy, ambientes de teste e sistemas que escalam com a demanda.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projetos"><span data-i18n="hero.projects">Ver projetos</span><i data-lucide="arrow-down-right" aria-hidden="true"></i></a>
+            <!-- Substitua o PDF em assets/ para atualizar o download do currículo. -->
+            <a class="button button-secondary" href="assets/curriculo-kaue-sobral.pdf" download data-i18n-label="hero.cvLabel"><i data-lucide="download" aria-hidden="true"></i><span data-i18n="hero.cv">Baixar CV</span></a>
+          </div>
+        </div>
+
+        <figure class="portrait">
+          <div class="portrait-top"><span>KAUÊ SOBRAL</span><i data-lucide="scan-line" aria-hidden="true"></i></div>
+          <div class="portrait-image">
+            <img src="assets/kaue-sobral.jpg" alt="Retrato de Kauê Sobral" data-i18n-alt="hero.portrait" width="600" height="600" fetchpriority="high">
+          </div>
+          <figcaption class="portrait-caption"><span><i data-lucide="map-pin" aria-hidden="true"></i>São Paulo, BR</span><span>FULL-CYCLE</span></figcaption>
+        </figure>
+      </div>
+      <div class="shell hero-bottom">
+        <div class="hero-facts">
+          <p><strong>5+</strong><span data-i18n="hero.years">anos de experiência</span></p>
+          <p><strong>AWS</strong><span data-i18n="hero.cloud">da arquitetura ao deploy</span></p>
+        </div>
+        <a class="scroll-cue" href="#stack" aria-label="Explorar portfólio" data-i18n-label="hero.explore"><span data-i18n="hero.explore">Explorar portfólio</span><i data-lucide="arrow-down" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <section class="section section-stack" id="stack" aria-labelledby="stack-title" tabindex="-1">
+      <div class="shell">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow"><span class="section-number">01</span><span data-i18n="stack.label">TECNOLOGIAS</span></p>
+          <h2 id="stack-title" data-i18n="stack.title">Minha stack</h2>
+          <p data-i18n="stack.intro">As ferramentas que uso para construir, entregar e operar produtos.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card" data-reveal><i data-lucide="terminal" aria-hidden="true"></i><h3 data-i18n="stack.backend">Backend</h3><p>Node.js · TypeScript · NestJS · Fastify</p></article>
+          <article class="skill-card" data-reveal><i data-lucide="panels-top-left" aria-hidden="true"></i><h3 data-i18n="stack.frontend">Frontend</h3><p>Vue · Nuxt · React · Next.js · Angular</p></article>
+          <article class="skill-card" data-reveal><i data-lucide="database" aria-hidden="true"></i><h3 data-i18n="stack.data">Dados</h3><p>PostgreSQL · Prisma · Firebase</p></article>
+          <article class="skill-card" data-reveal><i data-lucide="cloud" aria-hidden="true"></i><h3 data-i18n="stack.cloud">Cloud e infraestrutura</h3><p data-i18n="stack.cloudExperience">Experiência profissional com AWS, Docker e Kubernetes, automação de deploy com CI/CD e ambientes de teste.</p></article>
+          <article class="skill-card" data-reveal><i data-lucide="workflow" aria-hidden="true"></i><h3 data-i18n="stack.messaging">Mensageria</h3><p data-i18n="stack.messagingExperience">Experiência profissional com RabbitMQ e desenvolvimento do zero de uma solução interna de mensageria.</p></article>
+          <article class="skill-card" data-reveal><i data-lucide="brain-circuit" aria-hidden="true"></i><h3 data-i18n="stack.ai">Inteligência artificial</h3><p data-i18n="stack.aiKnowledge">Conhecimentos em LLMs, RAG, guardrails, criação de agentes, engenharia de prompts e avaliação de respostas.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-projects" id="projetos" aria-labelledby="projects-title" tabindex="-1">
+      <div class="shell">
+        <div class="section-heading projects-heading" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="section-number">02</span><span data-i18n="projects.label">PORTFÓLIO</span></p>
+            <h2 id="projects-title" data-i18n="projects.title">Projetos selecionados</h2>
+            <p data-i18n="projects.intro">Produtos que estou construindo e código que compartilho no GitHub.</p>
+          </div>
+          <div class="project-filters" id="project-filters" role="group" aria-label="Filtrar projetos" data-i18n-label="ui.filters" hidden>
+            <button type="button" data-filter="all" aria-pressed="true" data-i18n="projects.all">Todos</button>
+            <button type="button" data-filter="product" aria-pressed="false" data-i18n="projects.products">Produtos</button>
+            <button type="button" data-filter="repo" aria-pressed="false">GitHub</button>
+          </div>
+        </div>
+        <p class="sr-only" id="project-status" aria-live="polite"></p>
+
+        <div class="project-grid">
+          <!-- Atualize aqui os links públicos de deploy. O Orion permanece com o código privado. -->
+          <article class="project-card project-feature" data-project="product" data-reveal>
+            <div class="project-visual orbix-visual">
+              <img src="assets/orbix-dashboard.svg" alt="Painel demonstrativo do OrbixHub" data-i18n-alt="projects.orbixImage" width="660" height="400" loading="lazy">
+            </div>
+            <div class="project-body">
+              <p class="project-type"><span class="status-dot status-live" aria-hidden="true"></span><span data-i18n="projects.live">DISPONÍVEL ONLINE</span></p>
+              <h3>OrbixHub</h3>
+              <p data-i18n="projects.orbix">SaaS multi-tenant para oficinas e assistências técnicas. Reúne estoque, equipe, ordens de serviço, caixa e despesas, com suporte integrado pelo Orbix Admin.</p>
+              <ul class="tags"><li>SaaS</li><li>Multi-tenant</li><li data-i18n="projects.management">Gestão operacional</li></ul>
+              <div class="project-links">
+                <a class="button button-primary button-small" href="https://orbixsystem.com/" target="_blank" rel="noopener noreferrer" data-i18n-label="projects.orbixDeploy">Deploy<i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+                <a class="text-link" href="https://hub.orbixsystem.com/#/login" target="_blank" rel="noopener noreferrer" data-i18n="projects.hub">Abrir Hub</a>
+                <a class="text-link" href="https://admin.orbixsystem.com/#/login" target="_blank" rel="noopener noreferrer">Orbix Admin</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card project-feature" data-project="product" data-reveal>
+            <div class="project-visual orion-visual" aria-hidden="true">
+              <svg viewBox="0 0 520 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="orbit-glow"><stop stop-color="#ff434d" stop-opacity=".28"/><stop offset="1" stop-color="#ff434d" stop-opacity="0"/></radialGradient>
+                  <linearGradient id="orbit-line"><stop stop-color="#ff434d"/><stop offset="1" stop-color="#ff8a91" stop-opacity=".22"/></linearGradient>
+                  <pattern id="orbit-grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#ffb3b8" stroke-opacity=".12"/></pattern>
+                </defs>
+                <path fill="url(#orbit-grid)" d="M0 0h520v250H0z"/>
+                <ellipse cx="260" cy="125" rx="206" ry="126" fill="url(#orbit-glow)"/>
+                <circle cx="260" cy="125" r="61" stroke="#ff6971" stroke-opacity=".25"/>
+                <circle cx="260" cy="125" r="92" stroke="#ff6971" stroke-opacity=".2" stroke-dasharray="3 7"/>
+                <g transform="translate(260 125) rotate(-26)">
+                  <ellipse rx="156" ry="54" stroke="url(#orbit-line)" stroke-width="1.5"/>
+                  <ellipse rx="128" ry="33" stroke="#ff6971" stroke-opacity=".32"/>
+                  <circle cx="129" cy="-30" r="5" fill="#ff6971"/>
+                  <circle cx="-120" cy="12" r="3" fill="#ffb0b5"/>
+                </g>
+                <circle cx="260" cy="125" r="31" fill="#1b1116" stroke="#ff6f78"/>
+                <path d="M248 125h24m-12-12v24" stroke="#ff6971" stroke-width="1.5"/>
+                <circle cx="113" cy="70" r="2" fill="#ff8c93"/><circle cx="408" cy="169" r="2" fill="#ff8c93"/>
+              </svg>
+              <span class="orion-mark">ORION<span> / </span>02</span>
+            </div>
+            <div class="project-body">
+              <p class="project-type"><span class="status-dot" aria-hidden="true"></span><span data-i18n="projects.developing">EM DESENVOLVIMENTO</span></p>
+              <h3>Orion v2</h3>
+              <p data-i18n="projects.orion">Plataforma para pesquisa de produtos, catálogo, estoque e campanhas de marketplace. A IA apoia a pesquisa e os rascunhos de mídia, com revisão humana.</p>
+              <ul class="tags"><li>Next.js</li><li>NestJS</li><li>PostgreSQL</li><li>Python</li></ul>
+              <p class="project-private"><i data-lucide="lock-keyhole" aria-hidden="true"></i><span data-i18n="projects.private">Código privado</span></p>
+            </div>
+          </article>
+        </div>
+
+        <div class="repo-grid">
+          <!-- Coloque os links públicos do GitHub nas ações Repo. Só adicione Deploy quando houver uma URL publicada. -->
+          <article class="project-card repo-card" data-project="repo" data-reveal>
+            <div class="repo-card-top"><i data-lucide="layers" aria-hidden="true"></i><span>01</span></div>
+            <h3>TradeZone</h3>
+            <p data-i18n="projects.tradezone">Plataforma de anúncios e trocas de cartas de Magic: The Gathering, com catálogo e perfis.</p>
+            <ul class="tags"><li>Next.js</li><li>NestJS</li><li>PostgreSQL</li></ul>
+            <a class="text-link repo-link" href="https://github.com/DefaultD/TradeZone" target="_blank" rel="noopener noreferrer" data-i18n-label="projects.tradezoneRepo"><i data-lucide="github" aria-hidden="true"></i>Repo<i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+          </article>
+          <article class="project-card repo-card" data-project="repo" data-reveal>
+            <div class="repo-card-top"><i data-lucide="layout-dashboard" aria-hidden="true"></i><span>02</span></div>
+            <h3>CRUD Vue + Firebase</h3>
+            <p data-i18n="projects.crud">Protótipo de painel comercial com telas de produtos e pedidos.</p>
+            <ul class="tags"><li>Vue</li><li>Firebase</li></ul>
+            <a class="text-link repo-link" href="https://github.com/DefaultD/CrudVue-Firebase" target="_blank" rel="noopener noreferrer" data-i18n-label="projects.crudRepo"><i data-lucide="github" aria-hidden="true"></i>Repo<i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+          </article>
+          <article class="project-card repo-card" data-project="repo" data-reveal>
+            <div class="repo-card-top"><i data-lucide="notebook-pen" aria-hidden="true"></i><span>03</span></div>
+            <h3>Memoteca</h3>
+            <p data-i18n="projects.memoteca">Aplicação em Angular para criar e organizar um mural de pensamentos.</p>
+            <ul class="tags"><li>Angular</li><li>TypeScript</li></ul>
+            <a class="text-link repo-link" href="https://github.com/DefaultD/memoteca" target="_blank" rel="noopener noreferrer" data-i18n-label="projects.memotecaRepo"><i data-lucide="github" aria-hidden="true"></i>Repo<i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-experience" id="experiencia" aria-labelledby="experience-title" tabindex="-1">
+      <div class="shell experience-layout">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow"><span class="section-number">03</span><span data-i18n="experience.label">TRAJETÓRIA</span></p>
+          <h2 id="experience-title" data-i18n="experience.title">Experiência e formação</h2>
+          <p data-i18n="experience.intro">Minha trajetória em desenvolvimento de produtos, arquitetura de software e liderança técnica.</p>
+        </div>
+        <!-- Atualize os períodos e a trajetória com os dados do currículo. As traduções ficam em script.js. -->
+        <ol class="timeline">
+          <li data-reveal>
+            <p class="timeline-date" data-i18n="experience.sysDate">Desde jul. de 2021</p>
+            <h3 data-i18n="experience.sysRole">Desenvolvedor Full-Stack Sênior</h3>
+            <p class="timeline-place">Sys Evolution</p>
+            <p data-i18n="experience.sys">Arquitetura de APIs e SaaS multi-tenant, revisão de código, mentoria e automação de entregas com CI/CD.</p>
+          </li>
+          <li data-reveal>
+            <p class="timeline-date" data-i18n="experience.studyDate">2021–2023 · Formação concluída</p>
+            <h3 data-i18n="experience.studyRole">Análise e Desenvolvimento de Sistemas</h3>
+            <p class="timeline-place">UNINOVE</p>
+            <p data-i18n="experience.study">Formação superior em desenvolvimento, modelagem e implementação de sistemas.</p>
+          </li>
+          <li data-reveal>
+            <p class="timeline-date" data-i18n="experience.freelanceDate">Jul. de 2020 – fev. de 2021</p>
+            <h3 data-i18n="experience.freelanceRole">Desenvolvedor Full-Stack Freelancer</h3>
+            <p data-i18n="experience.freelance">Criação de sites e aplicações web sob medida, do levantamento de requisitos à entrega, com Vue e Firebase.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contato" aria-labelledby="contact-title" tabindex="-1">
+      <div class="shell">
+        <div class="contact-panel" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="section-number">04</span><span data-i18n="contact.label">CONTATO</span></p>
+            <h2 id="contact-title" data-i18n="contact.title">Vamos conversar?</h2>
+            <p data-i18n="contact.intro">Estou aberto a conversar sobre projetos de software e oportunidades de engenharia.</p>
+          </div>
+          <!-- Cole aqui os links do seu GitHub, LinkedIn e e-mail. -->
+          <div class="contact-links">
+            <a class="button button-primary" href="mailto:kaue.sobral19@gmail.com"><i data-lucide="mail" aria-hidden="true"></i><span data-i18n="contact.email">Enviar e-mail</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            <div class="contact-socials">
+              <a class="button button-secondary" href="https://github.com/DefaultD" target="_blank" rel="noopener noreferrer"><i data-lucide="github" aria-hidden="true"></i>GitHub</a>
+              <a class="button button-secondary" href="https://www.linkedin.com/in/kauesobral/" target="_blank" rel="noopener noreferrer"><i data-lucide="linkedin" aria-hidden="true"></i>LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <p>© <span id="copyright-year">2026</span> Kauê Sobral. <span data-i18n="footer.rights">Todos os direitos reservados.</span></p>
+      <a class="text-link" href="#inicio"><span data-i18n="footer.top">Voltar ao topo</span><i data-lucide="arrow-up" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+</body>
+</html>
